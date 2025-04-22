@@ -142,7 +142,7 @@ int main(){
 }
 
 Type Aliases
-Typedef
+- Typedef
 
  Pointers
 Declaration: int *ptr;
